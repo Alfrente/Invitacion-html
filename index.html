@@ -27,13 +27,13 @@
 
       /* Imágenes de fondo configurables por sección */
       --hero-bg-image: url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1800");
-      --countdown-bg-image: url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1600");
+      --countdown-bg-image: url("10.JPEG?w=1800");
       --message-bg-image: url("7.JPEG?w=1800");
       --celebration-bg-image: url("https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1800");
-      --info-bg-image: none;
-      --rsvp-bg-image: none;
-      --gallery-bg-image: url("9.JPEG?w=1600");
-      --gift-bg-image: none;
+      --info-bg-image: url("13.JPEG?w=1800");
+      --rsvp-bg-image: url("15.JPEG?w=1600");
+      --gallery-bg-image: url("14.JPEG?w=1600");
+      --gift-bg-image: url("12.JPEG?w=1800");
       --footer-bg-image: none;
 
       /* Imágenes de la galería */
@@ -349,7 +349,7 @@
     /* 2. Cuenta regresiva */
     .countdown {
       background:
-        linear-gradient(180deg, rgba(251, 247, 241, 0.96) 0%, rgba(232, 216, 199, 0.96) 100%),
+        linear-gradient(180deg, rgba(255, 245, 245, 0.50) 0%, rgba(255, 255, 255, 0.55) 100%),
         var(--countdown-bg-image) center/cover no-repeat;
       border-top: 1px solid rgba(154, 113, 76, 0.25);
     }
@@ -569,7 +569,8 @@
 
     /* 5. Información útil */
     .info {
-      background:
+        background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.50) 0%, rgba(255, 255, 255, 0.40) 100%),
         var(--info-bg-image),
         radial-gradient(circle at 80% 15%, rgba(255, 253, 249, 0.6), transparent 45%),
         linear-gradient(180deg, var(--ivory) 0%, var(--beige) 100%);
@@ -649,7 +650,7 @@
     /* 6. Galería fotográfica + visor completo (Lightbox) */
     .gallery {
       background:
-        linear-gradient(rgba(62, 46, 22, 0.55), rgba(44, 39, 25, 0.6)),
+        linear-gradient(rgba(255, 253, 251, 0.55), rgba(44, 39, 25, 0.6)),
         var(--gallery-bg-image),
         radial-gradient(circle at 90% 80%, rgba(154, 113, 76, 0.55), transparent 45%),
         linear-gradient(180deg, rgba(56, 38, 26, 0.55) 0%, rgba(232, 216, 199, 0.98) 100%);
@@ -807,10 +808,11 @@
     /* 7. Regalos / Lluvia de sobres */
     .gift {
       background:
+       linear-gradient(rgba(255, 255, 255, 0.28), rgba(197, 189, 178, 0.65)),
+      radial-gradient(circle at 50% 20%, rgba(255, 253, 249, 0.35), transparent 55%),
         var(--gift-bg-image),
-        radial-gradient(circle at 50% 20%, rgba(255, 253, 249, 0.35), transparent 55%),
-        linear-gradient(180deg, var(--ivory) 0%, rgba(154, 113, 76, 0.22) 100%);
-      background-size: cover, auto, auto;
+               linear-gradient(180deg, var(--ivory) 0%, rgba(154, 113, 76, 0.22) 100%);
+      background-size: cover;
       background-position: center;
       border-top: 1px solid rgba(154, 113, 76, 0.28);
     }
@@ -837,9 +839,11 @@
     /* 8. Confirmación de asistencia (RSVP) */
     .rsvp {
       background:
+              linear-gradient(rgba(255, 253, 251, 0.55), rgba(44, 39, 25, 0.6)),
+
         var(--rsvp-bg-image),
         linear-gradient(180deg, #EFE3D5 0%, #E3CEB6 100%);
-      background-size: cover, auto;
+      background-size: cover;
       background-position: center;
       border-top: 1px solid rgba(154, 113, 76, 0.28);
     }
